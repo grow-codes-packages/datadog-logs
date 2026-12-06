@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/datadog-logs/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#24](https://github.com/grow-codes-packages/datadog-logs/issues/24)) ([13f9f61](https://github.com/grow-codes-packages/datadog-logs/commit/13f9f61a0ca3565896a78bd37707d71a1e689401))
+* **typescript:** Bump the typescript group across 1 directory with 5 updates ([#23](https://github.com/grow-codes-packages/datadog-logs/issues/23)) ([675e6f6](https://github.com/grow-codes-packages/datadog-logs/commit/675e6f68ad1b72aa6fcb84310d7d6c2d94aee409))
+
 ## [0.2.0](https://github.com/grow-codes-packages/datadog-logs/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/datadog-logs/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#22](https://github.com/grow-codes-packages/datadog-logs/issues/22)) ([220d638](https://github.com/grow-codes-packages/datadog-logs/commit/220d638e15770cfd5c18b8a94f239c55aec84dc2))
+
 ## [0.2.0](https://github.com/grow-codes-packages/datadog-logs/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 

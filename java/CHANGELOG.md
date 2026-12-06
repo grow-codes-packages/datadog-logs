@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/datadog-logs/compare/java-v0.2.0...java-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **java:** Bump org.apache.maven:apache-maven from 3.10.1 to 3.10.2 in /java in the java group across 1 directory ([#21](https://github.com/grow-codes-packages/datadog-logs/issues/21)) ([2b8ee9c](https://github.com/grow-codes-packages/datadog-logs/commit/2b8ee9cccb43a228518385c629fd04a85f04d1c9))
+
 ## [0.2.0](https://github.com/grow-codes-packages/datadog-logs/compare/java-v0.1.2...java-v0.2.0) (2026-11-20)
 
 
