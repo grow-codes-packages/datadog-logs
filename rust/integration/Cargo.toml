@@ -17,7 +17,7 @@ serde_json = "1.0.120"
 async-trait = "0.1.80"
 flate2 = "1.0.30"
 futures = { version = "0.3.30", default-features = false, features = ["std", "async-await"] }
-reqwest = { version = "0.12.9", default-features = false, features = ["rustls-tls-native-roots", "json"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json", "query"] }
 # framework adapters exercised against the intake
 log = { version = "0.4.22", features = ["std", "kv"] }
 tracing = { version = "0.1.40", default-features = false, features = ["std", "attributes"] }
